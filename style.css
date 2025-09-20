@@ -1,0 +1,384 @@
+@font-face {
+    font-family: "RedHat-Bold";
+    src: url(assets/fonts/static/RedHatText-Bold.ttf);
+}
+@font-face {
+    font-family: "RedHat-Regular";
+    src: url(assets/fonts/static/RedHatText-Regular.ttf);
+}
+@font-face {
+    font-family: "RedHat-SemiBold";
+    src: url(assets/fonts/static/RedHatText-SemiBold.ttf);
+}
+:Root{
+    --primary-color:hsl(14, 86%, 42%);
+    --secondary-color: hsl(12, 20%, 44%);
+}
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: hsl(24, 20%, 90%);
+}
+h1{
+    margin-left: 5px;
+    font-family: "RedHat-Bold", sans-serif;
+}
+#container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 30px;
+
+}
+.grid-container{
+    display: grid;
+    /* background-color: blue; */
+    grid-template-columns: 2fr 1fr;
+    width: 100%;
+    /* height: auto; */
+    /* margin: 20px 30px 0px 30px ; */
+}
+.cart-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 100%;
+    height: auto;
+}
+.item{
+    display: flex;
+    position: relative;
+    width: 260px;
+    height: 260px;
+    /* background-color: blue; */
+    justify-content: center;
+}
+.product{
+    width: 250px;
+    height: 250px;
+    border-radius: 10px;
+}
+.item-btn{
+    font-family: "RedHat-SemiBold";
+    position: absolute;
+    bottom: 0px;
+    height: 30px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 20px;
+    padding: 5px 15px;
+    border: 1px solid var(--secondary-color);
+}
+.item-btn:focus{
+    background-color: red;
+}
+
+.increment{
+    display: flex;
+    width: 120px;
+    text-align: center;
+    margin-top: 0px;
+    position: relative;
+    justify-content: space-between;
+}
+
+.decrement-btn{
+    display: flex;
+    background-color: red;
+    border: 1px solid white;
+    border-radius: 100%;
+    width: 15px; 
+    height: 15px; 
+    align-items: center; 
+    justify-content: center;
+}
+.decrement-btn:focus{
+    background-color: white;
+}
+.decrement-btn img{
+    width: 2px;
+    height: 2px;
+}
+
+.increment-btn{
+    display: flex;
+    background-color: red;
+    border: 1px solid white;
+    border-radius: 100%;
+    width: 15px; 
+    height: 15px; 
+    align-items: center; 
+    justify-content: center;
+}
+.increment-btn:focus{
+    background-color: white;
+}
+.increment-btn img{
+    width: 10px;
+    height: 10px;
+}
+.increment-btn img:focus{
+    color: red;
+}
+.qty-display{
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+    margin: 0px;
+    color: black;
+}
+
+.item-btn img{
+    width: 15px;
+}
+.show-cart{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+.cart-details{
+    background-color: white;
+    height: auto;
+    padding: 15px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    text-align: center;
+}
+.cart-details h2{
+    text-align: left;
+    color: var(--primary-color);
+    font-family: "RedHat-Bold", sans-serif;
+}
+.cart-details p{
+    font-family: "RedHat-SemiBold", sans-serif;
+    color: hsl(12, 20%, 44%);
+}
+.product-data{
+    margin: 15px 0px 25px 5px;
+}
+.product-data p, h3{
+    margin: 5px 0px;
+}
+.product-category{
+    font-family: "RedHat-SemiBold", sans-serif;
+    color: hsl(12, 20%, 44%);
+    font-size: smaller;
+}
+.product-data h3{
+    font-family: "RedHat-Bold";
+    font-size: 14px;
+}
+.product-price{
+    font-family: "RedHat-Bold";
+    color: var(--primary-color);
+    font-size: small;
+}
+.cart-items{
+    display: none;
+    text-align: left;
+    position: relative;
+}
+.icon-remove{
+    position: absolute;
+    right: 0px;
+    border-radius: 20px;
+    border: 1px solid black;
+    background-color: white;
+}
+.confirm-order{
+    background-color: hsl(14, 97%, 26%);
+    border-radius: 20px;
+    color: white;
+    width: 80%;
+    padding: 10px 30px; 
+    font-size: 15px;
+    border: none;
+}
+.carbon-container{
+    display: none;
+    /* position: absolute; */
+    /* bottom: 0px; */
+    margin-top: 10px;
+}
+.total{
+    text-align: left;
+    font-size: 20px;
+}
+.total-order{
+    text-align: left;
+}
+.total-price{
+    margin-left: 200px;
+    
+}
+.modal-container{
+    border-radius: 10px;
+    border: none;
+
+}
+.modal-content{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 5px;
+    margin-right: 5px;
+    background-color: white;
+
+    /* margin-top: 50px;
+    margin-bottom: 50px; */
+}
+.modal-content img{
+    width: 50px;
+    margin-bottom: 15px;
+}
+.modal-content h2{
+    font-family: "RedHat-Bold", sans-serif;
+    font-size: 40px;
+    margin: 0px;
+}
+.modal-content p{
+    font-family: "RedHat-SemiBold", sans-serif;
+    margin: 0px;
+    color: rgb(146, 146, 146);
+}
+::backdrop{
+    background-color: black;
+  opacity: 0.35;
+}
+.modal-btn{
+    background-color: hsl(14, 98%, 37%);
+    border-radius: 20px;
+    color: rgb(225, 220, 220);
+    width: 100%;
+    padding: 10px 30px; 
+    font-size: 15px;
+    border: none;
+    font-family: "RedHat-SemiBold";
+}
+.order-items-container{
+    width: 100%;
+    height: auto;
+    padding: 10px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    background-color: rgba(249, 236, 206, 0.406);
+
+}
+.order-item{
+    position: relative;
+    width: 100%;
+    height: auto;
+    border: 2px solid red;
+    background-color:red 
+}
+.confirm-order-container{
+    display: flex;
+    width: 100%;
+    position: relative;
+    border-bottom: 1px solid rgba(147, 146, 146, 0.187) ;
+    background-color: rgba(249, 236, 206, 0.406);
+    margin-bottom: 10px;
+}
+.confirm-name{
+    margin: 0px;
+    font-family: "RedHat-Bold";
+    font-size: 14px;
+}
+.confirm-qty{
+    margin: 0px;
+    font-family: "RedHat-SemiBold";
+    color: var(--primary-color);
+}
+.qty{
+    color: rgb(175, 171, 171);
+    margin-left: 5px;
+}
+.confirm-totals{
+    position: absolute;
+    right: 0px;
+    font-size: 17px;
+    font-family: "RedHat-SemiBold";
+}
+.confirm-total{
+    position: absolute;
+    right: 0px;
+    margin-right: 30px;
+    font-size: 25px;
+
+    font-family: "RedHat-Bold";
+}
+.confirm-order-total{
+    display: block;
+    color: blue;
+}
+.thumpnail{
+    width: 50px;
+    border-radius: 5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.attribution{
+    width: 100%;
+    height: 50px;
+    margin: 0px;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-style: italic;
+    font-family: "RedHat-SemiBold";
+    color: white;
+}
+@media only screen and (max-width: 600px){
+    .grid-container{
+        display: block;
+    }
+    .show-cart{
+        margin-top: 15px;
+    }
+    .cart-container{
+    grid-template-columns: 1fr;
+    }
+    .item{
+    display: flex;
+    position: relative;
+    width: 100%;
+    height: 260px;
+    /* background-color: blue; */
+    justify-content: center;
+    }
+    .product{
+        width: 100%;
+        height: 250px;
+        border-radius: 10px;
+        
+    }
+    .item-btn{
+        position: absolute;
+        bottom: 0px;
+        height: 30px;
+        text-align: center;
+        cursor: pointer;
+    }
+    .item-btn img{
+        width: 15px;
+    }
+    .show-cart{
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Product list with cart</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <div id="container">
+    <div class="grid-container">
+      <div class="dessert-container">
+        <h1>Desserts</h1>
+        <div class="cart-container"></div>
+      </div>
+      <div class="show-cart">
+        <div class="cart-details">
+
+          <h2>Your Cart (<span class="count"></span>)</h2>
+            <div class="illustration">
+              <img class="illustration-img" src="assets/images/illustration-empty-cart.svg" alt="illustration-cart">
+              <p>Your added items will appear here</p>
+            </div>
+
+            <div class="cart-items"></div>            
+            <div class="carbon-container">
+              <h5 class="total"><span class="total-order"></span>Order Total<span class="total-price"></span></h5>
+              <p class="carbon"><img src="assets/images/icon-carbon-neutral.svg" alt=""> This is a <b>carbon-neutral</b> delivery</p>
+              <button class="confirm-order">Confirm Order</button>
+            </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+
+
+<dialog id="myModal" class="modal-container">
+  <div class="modal-content">
+    <img src="assets/images/icon-order-confirmed.svg" alt="">
+    <h2>Order Confirmed</h2>
+    <p>We hope you enjoy your food!</p>
+  </div>
+  <div class="order-items-container">
+      <div class="order-items"></div>
+      <p>Order Total <span class="confirm-total"></span></p>
+  </div>
+
+
+  <button class="modal-btn">Start New Order</button>
+</dialog>
+
+
+  
+
+
+
+
+  <div class="attribution">
+    Designed By <a style="margin-right: 5px; margin-left: 5px; text-decoration: none; color: rgb(209, 150, 0);" href="#"> Ojo Azeez Olawale </a> |  <span style="margin-left: 5px;" class="date"></span>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
